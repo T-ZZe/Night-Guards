@@ -66,7 +66,7 @@ public final class FlyCheck extends Check {
         Surroundings around = ctx.surroundings();
         if (around.explainsVerticalAnomaly()) {
             d.flyBuffer = 0;
-            if (around.bounceBlock) {
+           if (around.bounceBlock()) {
                 d.grace(System.currentTimeMillis(), s.graceBounceMs);
             }
             return;
